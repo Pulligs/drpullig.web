@@ -41,6 +41,7 @@ Wir sind eine Privatärztliche Praxis in Simmern im Hunsrück (Rheinland-Pfalz, 
 ## Kostenlose Materialien und Literatur
 
 - [Literatur-Übersicht](https://www.drpullig.com/literatur): Alle Bücher, Guides und Programme in einer Übersicht
+- [Weihnachten im Plan – Rezeptheft für Patienten in Darmbehandlung](https://www.drpullig.com/pdfs/weihnachten-im-plan.pdf): Kostenloses saisonales PDF-Heft von Dr. med. Carmen Pullig. 37 Seiten festliche Rezepte für Patienten mit SIBO, Reizdarm, Nahrungsmittelunverträglichkeiten oder in anderen Phasen einer Darmbehandlung – alle glutenfrei, milchfrei und ohne Zuckerzusatz. Enthält ein komplettes Festmenü (Maronen-Pastinaken-Suppe, Rinderschmorbraten, Hokkaido mit Quinoa, Apfelrotkohl, Kartoffelklöße glutenfrei), einen eigenen SIBO-Teil (zusätzlich ohne Zwiebel, Knoblauch, Hülsenfrüchte, Ei und Datteln: Entenbrust mit Orangen, Lachs mit Kräuter-Zitronen-Kruste, Karotten-Ingwer-Suppe), Desserts und acht Plätzchen-Sorten ohne Zuckerzusatz (Kokosmakronen, Spekulatius-Sterne, Vanillekipferl, SIBO-geeignete Kokos-Zimt-Taler), ein Nuss-Früchtebrot und einen alkoholfreien Winterpunsch. Mit acht praktischen Tipps für Einladungen und Familienessen.
 - [Nährstoff-Guide](https://www.drpullig.com/naehrstoff-guide): Kostenloser praktischer Guide zu 16 wichtigen Mikronährstoffen – mit Dosierungen, Lebensmittelquellen, Wechselwirkungen und Tagesplan.
 - [Longevity ohne Hype](https://www.drpullig.com/longevity-ohne-hype/): Kostenloses Heft zum Mitmachen – die Basis, bevor Sie das nächste Präparat kaufen. Zehn Fragen vor jedem Kauf, Selbsttest zu sieben Bereichen (Licht, Bewegung, Schlaf, Atem, Essen, Natur, Menschen) mit automatischer Auswertung, Wenn-Dann-Anker und 30-Tage-Plan mit Tracker. Interaktiv im Browser, Eingaben bleiben lokal auf dem Gerät; zusätzlich als PDF fürs Handy. Mit Quellenverzeichnis.
 - **Stresskrank** (Buch von Dr. Andreas Pullig): Über Stress, Erschöpfung und Wege heraus
@@ -123,4 +124,4 @@ Vollständige URL-Liste: https://www.drpullig.com/sitemap.xml
 
 ---
 
-Letzte Aktualisierung: 2026-10-22
+Letzte Aktualisierung: 2026-12-19
